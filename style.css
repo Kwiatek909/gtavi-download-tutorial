@@ -1,0 +1,135 @@
+* {
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #121212;
+    color: white;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+    padding: 20px;
+    border-bottom: 1px solid #2a2a2a;
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    margin: 0;
+    font-size: 30px;
+}
+
+main {
+    width: 100%;
+    flex: 1;
+    padding: 30px 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+main > div {
+    max-width: 900px;
+}
+
+h2 {
+    color: #ffffff;
+    margin-top: 0;
+    margin-bottom: 14px;
+    padding-left: 12px;
+    border-left: 4px solid var(--theme);
+    font-size: 21px;
+}
+
+ul,
+ol {
+    padding-left: 22px;
+    margin: 10px 0;
+}
+
+li {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #eaeaea;
+}
+
+p {
+    margin: 10px 0;
+    font-size: 16px;
+    color: #cccccc;
+}
+
+a {
+    color: var(--theme);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:hover {
+    color: var(--theme);
+    text-decoration: underline;
+    filter: brightness(1.2);
+}
+
+span {
+    background-color: #252525;
+    color: #ffffff;
+    padding: 2px 7px;
+    border-radius: 4px;
+    border: 1px solid #444444;
+    font-size: 14px;
+}
+
+footer {
+    width: 100%;
+    padding: 25px 10%;
+    border-top: 1px solid #2a2a2a;
+    color: #777777;
+    font-size: 14px;
+    margin-top: auto;
+    text-align: center;
+}
+
+:root {
+    --theme: #7b84f5;
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 25px 6% 15px 6%;
+    }
+
+    main {
+        padding: 20px 6%;
+        gap: 24px;
+    }
+
+    footer {
+        padding: 20px 6%;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+
+    li,
+    p {
+        font-size: 15px;
+    }
+}
