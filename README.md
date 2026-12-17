@@ -4,7 +4,7 @@ Nieoficjalny poradnik przedstawiający informacje dotyczące przygotowania kompu
 
 ## Jak skorzystać
 
-Pobierzcie pliki z tego repozytorium poprzez release. Wypakuj pliki, a następnie uruchom `index.html` w dowolnej przeglądarce.
+Pobierzcie pliki z tego repozytorium poprzez releases. Wypakuj pliki, a następnie uruchom `index.html` w dowolnej przeglądarce.
 
 ## Zawartość projektu
 
