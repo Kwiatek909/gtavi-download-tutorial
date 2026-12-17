@@ -14,4 +14,4 @@ Nieoficjalny poradnik przedstawiający informacje dotyczące przygotowania kompu
 
 Poradnik ma charakter nieoficjalny i edukacyjny. Nie jest powiązany z Rockstar Games ani Microsoft. Nie gwarantuje poprawnego działania na każdym komputerze. Korzystaj wyłącznie z legalnie pozyskanych plików.
 
-###Swoje problemy możecie opisywać w zakładce "Issues" na Github!
+### Swoje problemy możecie opisywać w zakładce "Issues" na Github!
