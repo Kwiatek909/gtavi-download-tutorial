@@ -2,6 +2,10 @@
 
 Nieoficjalny poradnik przedstawiający informacje dotyczące przygotowania komputera oraz procesu instalacji i uruchamiania Grand Theft Auto VI na systemie Windows.
 
+## Jak skorzystać
+
+Pobierzcie pliki z tego repozytorium poprzez release. Wypakuj pliki, a następnie uruchom `index.html` w dowolnej przeglądarce.
+
 ## Zawartość projektu
 
 - Wymagania sprzętowe.
