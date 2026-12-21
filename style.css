@@ -18,6 +18,10 @@ body {
     flex-direction: column;
 }
 
+img {
+    width: 5%;
+}
+
 header {
     width: 100%;
     padding: 20px;
@@ -90,6 +94,25 @@ span {
     border-radius: 4px;
     border: 1px solid #444444;
     font-size: 14px;
+}
+
+.video-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 12px auto 0 auto;
+    display: block;
+    justify-content: center;
+    text-align: center;
+}
+
+.video-container video {
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    border-radius: 8px;
+    border: 1px solid #2a2a2a;
+    background-color: #000000;
+    margin: 5px;
 }
 
 footer {
