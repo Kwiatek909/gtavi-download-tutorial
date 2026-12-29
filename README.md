@@ -1,4 +1,4 @@
-# Grand Theft Auto VI PC – Poradnik instalacyjny
+# Grand Theft Auto VI PC - Poradnik instalacyjny
 
 Nieoficjalny poradnik przedstawiający informacje dotyczące przygotowania komputera oraz procesu instalacji i uruchamiania Grand Theft Auto VI na systemie Windows.
 
