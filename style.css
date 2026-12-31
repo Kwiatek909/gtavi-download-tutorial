@@ -83,7 +83,7 @@ a {
 
 a:hover {
     color: var(--theme);
-    text-decoration: underline;
+    text-decoration: none;
     filter: brightness(1.2);
 }
 
@@ -99,7 +99,7 @@ span {
 .video-container {
     width: 100%;
     max-width: 900px;
-    margin: 12px auto 0 auto;
+    margin: 8px auto 0 auto;
     display: block;
     justify-content: center;
     text-align: center;
