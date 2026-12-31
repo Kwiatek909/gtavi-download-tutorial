@@ -1,23 +1,21 @@
-# Grand Theft Auto VI PC - Poradnik instalacyjny
+# Grand Theft Auto VI PC - Installation Guide
 
-Nieoficjalny poradnik przedstawiający informacje dotyczące przygotowania komputera oraz procesu instalacji i uruchamiania Grand Theft Auto VI na systemie Windows.
+An unofficial guide providing information on preparing your PC, as well as the process of installing and running Grand Theft Auto VI on Windows.
 
-## Jak skorzystać
+## How to Use
 
-Pobierzcie pliki z tego repozytorium poprzez releases. Wypakuj pliki, a następnie uruchom `index.html` w dowolnej przeglądarce.
+Download the files from this repository via Releases. Extract the files, and then open `index.html` in any web browser.
 
-## Zawartość projektu
+## Project Contents
 
-- Wymagania sprzętowe.
-- Informacje o potrzebnym oprogramowaniu.
-- Instrukcja krok po kroku.
-- Informacje dotyczące konfiguracji i uruchamiania.
-- Przydatne linki i źródła aktualizacji.
+- System requirements.
+- Information on required software.
+- Step-by-step instructions.
+- Configuration and launch information.
+- Useful links and update sources.
 
-## Ważne informacje
+## Important Information
 
-Poradnik ma charakter nieoficjalny i edukacyjny. Nie jest powiązany z Rockstar Games ani Microsoft. Nie gwarantuje poprawnego działania na każdym komputerze. Korzystaj wyłącznie z legalnie pozyskanych plików.
+This guide is unofficial and for educational purposes only. It is not affiliated with Rockstar Games or Microsoft. Proper functionality on every computer is not guaranteed. Use only legally obtained files.
 
-Swoje problemy możecie opisywać w zakładce "Issues" na Github, może odczytam.
-
-### [EN] For non-Polish speakers: Use your browser's built-in translation feature to translate the website into your preferred language.
+You can report any issues in the "Issues" tab on GitHub, I might read them.
